@@ -1,11 +1,9 @@
+![ShipIt](shipit.png)
+
 # ShipIt License Auditor
 
-Review third-party licenses and attribution needs in a Unity project.
+Review third-party licenses in your Unity project and prepare credits for release. The findings are informational and do not replace legal advice.
 
-[![ShipIt License Auditor overview](product-marketing-overview.png)](product-marketing-overview.png)
+[ShipIt website](https://shipitunity.com) · [Unity Asset Store publisher](https://assetstore.unity.com/publishers/150952)
 
-License findings are informational. Consult a qualified professional for legal advice.
-
-[Features](FEATURES.md) · [Version history](CHANGELOG.md) · [ShipIt](https://shipitunity.com) · [Asset Store publisher](https://assetstore.unity.com/publishers/150952)
-
-Product information only. Source code and package files are private. Please keep credentials and project files out of public posts.
+This page contains product information only. Toolkit source and packages are private.
